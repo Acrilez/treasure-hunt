@@ -9,3 +9,5 @@
 ## Review a documentation change
 
 Read the pull request diff and check that the wording matches the linked issue. Follow links to files in the repository, such as the [README](README.md), to confirm they point to the intended content. Documentation-only changes can be reviewed by inspecting the diff and checking its links.
+
+Check the rendered Markdown preview for broken headings, lists, and code blocks.
